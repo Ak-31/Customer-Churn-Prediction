@@ -1,0 +1,73 @@
+{
+  "logistic_regression": {
+    "val_metrics": {
+      "threshold": 0.4556,
+      "recall": 0.9091,
+      "precision": 0.8213,
+      "f1": 0.8629,
+      "roc_auc": 0.9776,
+      "pr_auc": 0.9388
+    },
+    "test_metrics": {
+      "threshold": 0.45556135631363437,
+      "recall": 0.9465,
+      "precision": 0.7849,
+      "f1": 0.8582,
+      "roc_auc": 0.9805,
+      "pr_auc": 0.9511
+    },
+    "params": {
+      "model__penalty": "l2",
+      "model__C": "1"
+    }
+  },
+  "random_forest": {
+    "val_metrics": {
+      "threshold": 0.5118,
+      "recall": 0.9037,
+      "precision": 0.8284,
+      "f1": 0.8645,
+      "roc_auc": 0.9745,
+      "pr_auc": 0.9367
+    },
+    "test_metrics": {
+      "threshold": 0.5117651915088985,
+      "recall": 0.9198,
+      "precision": 0.8113,
+      "f1": 0.8622,
+      "roc_auc": 0.9774,
+      "pr_auc": 0.9453
+    },
+    "params": {
+      "model__n_estimators": "100",
+      "model__min_samples_leaf": "5",
+      "model__max_features": "sqrt",
+      "model__max_depth": "8"
+    }
+  },
+  "gradient_boosting": {
+    "val_metrics": {
+      "threshold": 0.2613,
+      "recall": 0.8877,
+      "precision": 0.83,
+      "f1": 0.8579,
+      "roc_auc": 0.9737,
+      "pr_auc": 0.9347
+    },
+    "test_metrics": {
+      "threshold": 0.261322275842507,
+      "recall": 0.9278,
+      "precision": 0.7941,
+      "f1": 0.8557,
+      "roc_auc": 0.9811,
+      "pr_auc": 0.9528
+    },
+    "params": {
+      "model__n_estimators": "100",
+      "model__min_samples_leaf": "10",
+      "model__max_depth": "4",
+      "model__learning_rate": "0.05"
+    }
+  },
+  "best_model": "gradient_boosting"
+}
